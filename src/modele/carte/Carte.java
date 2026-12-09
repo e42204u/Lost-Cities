@@ -18,9 +18,9 @@ public class Carte implements Comparable<Carte> {
     public TypeCarte getType() {return type; }
 
     @Override
-    public int comapreTo(Carte o) { //o=autre carte
+    public int compareTo(Carte o) { //o=autre carte
         if (o==null){
-            retrun 1;
+            return 1;
         }
         return ORDRE.compare(this, o);
     }
@@ -38,8 +38,4 @@ public class Carte implements Comparable<Carte> {
         return Objects.hash(couleur,type);
     }
 
-    @Override
-    public int compareTo(Carte o) {
-        return 0;
-    }
 }

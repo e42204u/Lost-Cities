@@ -53,11 +53,11 @@ public abstract class PaquetBase implements Paquet {
             return cartes.get(indice);
             }
         @Override
-            public Stream<Carte> cartes () {
+            public Stream<Carte> cartes() {
             return cartes.stream();
             }
         @Override
-            public int getIndice(Carte carte){
+           public int getIndice(Carte carte){
             return cartes.indexOf(carte);
             }
         @Override
