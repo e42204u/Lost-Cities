@@ -24,7 +24,8 @@ public abstract class PaquetBase implements Paquet {
     }
 
     protected void melanger() {
-        Collections.random(paquet);
+        Collections.shuffle(paquet);
+        //ATTENTION pour mélanger, on utilise shuffle
     }
 
     protected void vider() {
