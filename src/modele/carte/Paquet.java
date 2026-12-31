@@ -24,8 +24,16 @@ public interface Paquet extends Iterable<Carte> {
         return  null;
     }
 
+    default Carte voirDerniereCarte(){
+        if(getNbCartes() != 0) {
+            return voirCarte(getNbCartes()-1);
+        }
+        return null;
+    }
+
 
     }
+
 
 
 }
