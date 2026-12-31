@@ -15,7 +15,8 @@ public enum TypeCarte {
     private final int valeur;
 
     TypeCarte(int valeur) {
-        this.valeur = valeur;
+        this.valeur = valeur; /*en java, le constructeur d'un enum est
+        toujours privé ducoup on ne peut pas faire new TypeCarte() */
     }
 
     public int getValeur() {
