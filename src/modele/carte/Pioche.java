@@ -22,7 +22,7 @@ public class Pioche extends PaquetBase implements Piochable {
     }
 
     @Override
-    public void prendreCarte() {
+    public Carte prendreCarte() {
         return prendrePremiereCarte();
     }
 }
